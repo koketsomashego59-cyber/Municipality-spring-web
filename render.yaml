@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: municipality-spring-web
+    runtime: docker
+    plan: free
+    envVars:
+      - key: SPRING_PROFILES_ACTIVE
+        value: h2
+      - key: APP_OPEN_BROWSER
+        value: "false"
