@@ -51,7 +51,7 @@ Open http://localhost:9124/
    **Windows (PowerShell):**
    ```powershell
    $env:DB_USERNAME="root"
-   $env:DB_PASSWORD="your_mysql_password"
+   $env:DB_PASSWORD="2005"
    .\run.bat
    ```
 
