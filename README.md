@@ -2,12 +2,6 @@
 
 Smart Municipal Service Management System built with Spring Boot, JSP/Servlets, Spring Data JPA, and MySQL (with an embedded H2 demo profile and Docker support)
 
-## Prerequisites (for local non-Docker runs)
-
-- **Java JDK 17 or newer** (`java -version`)
-- **MySQL 8+** *(optional — use the `h2` profile or Docker if MySQL is not installed)*
-- Maven is **not** required globally; the project includes the Maven Wrapper (`mvnw` / `mvnw.cmd`).
-
 ---
 
 ## Endpoints
