@@ -2,7 +2,7 @@
 
 A smart municipal service request management system for logging, viewing, updating, and deleting citizen service requests. The application combines a Spring Boot REST API with JSP and servlet-based web pages, and can use either MySQL or an embedded H2 database.
 
-**Live demo:** https://municipality-spring-web.onrender.com/
+**Live demo:** https://municipality-spring-web.onrender.com
 
 ## Features
 
