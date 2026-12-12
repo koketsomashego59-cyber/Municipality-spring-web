@@ -107,28 +107,6 @@ Stop containers and delete persisted MySQL data:
 ```bash
 docker compose down -v
 ```
-
-### Option 2: Local MySQL
-
-1. Install Java 17 and MySQL 8.
-2. Create or initialize the `municipalsystem` database.
-3. Start MySQL.
-4. Optionally initialize the schema from `db/Municipal Database.sql`.
-5. Run:
-
-```bash
-./mvnw spring-boot:run \
-  -Dspring-boot.run.arguments="--DB_URL=jdbc:mysql://localhost:3306/municipalsystem?createDatabaseIfNotExist=true&sslMode=DISABLED&allowPublicKeyRetrieval=true&serverTimezone=UTC --DB_USERNAME=root --DB_PASSWORD=2005"
-```
-
-Environment-variable form:
-
-```bash
-export DB_URL='jdbc:mysql://localhost:3306/municipalsystem?createDatabaseIfNotExist=true&sslMode=DISABLED&allowPublicKeyRetrieval=true&serverTimezone=UTC'
-export DB_USERNAME=root
-export DB_PASSWORD=2005
-export APP_OPEN_BROWSER=false
-./mvnw spring-boot:run
 ```
 
 ## Web Pages
