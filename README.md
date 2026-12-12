@@ -199,16 +199,6 @@ Content-Type: application/json
 DELETE /residents/{id}
 ```
 
-### Example with cURL
-
-```bash
-curl http://localhost:9124/residents
-
-curl -X POST http://localhost:9124/residents \
-  -H 'Content-Type: application/json' \
-  -d '{"citizenFirstName":"Nico","citizenLastName":"Mashego","requestType":"Infrastructure","description":"Streetlight outage"}'
-```
-
 ## Validation Rules
 
 - Citizen first name, last name, request type, and description are required
