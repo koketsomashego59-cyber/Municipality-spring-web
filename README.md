@@ -4,8 +4,6 @@ A smart municipal service request management system for logging, viewing, updati
 
 **Live demo:** https://municipality-spring-web.onrender.com
 
-## Features
-
 - Submit municipal service requests through a JSP/Servlet interface
 - View and delete existing requests
 - Create, read, update, and delete requests through a REST API
@@ -16,14 +14,14 @@ A smart municipal service request management system for logging, viewing, updati
 - Input validation and JSON error handling
 - Integration tests covering REST and servlet/JDBC workflows
 
-## Technology Stack
+## Stack
 
-- Java 17
-- Spring Boot 4
-- Spring MVC and Spring Data JPA
+- Java 17+
+- Spring Boot 
+- Spring MVC and Spring Data JPA dependecies
 - JSP, JSTL, and Jakarta Servlets
 - Hibernate
-- MySQL 8.4
+- MySQL 
 - H2 database
 - Maven Wrapper
 - Docker and Docker Compose
@@ -43,15 +41,11 @@ src/main/java/
 ├── config/                 Web, datasource, and startup configuration
 └── exception/              Custom exceptions and global handler
 
-src/main/resources/         Application properties
-src/main/webapp/            JSP pages and web configuration
-src/test/java/              Integration tests
- db/                        MySQL initialization SQL
 ```
 
 ## Quick Start with H2
 
-H2 is the simplest way to run the application locally. It stores data in `./data/municipalsystem`.
+H2 is the simplest way to run the application locally. It stores data in `./data/municipalsystem`. Database
 
 ### Linux/macOS
 
