@@ -107,6 +107,7 @@ Stop containers and delete persisted MySQL data:
 ```bash
 docker compose down -v
 ```
+## REST APIs
 ```
 
 ## Web Pages
