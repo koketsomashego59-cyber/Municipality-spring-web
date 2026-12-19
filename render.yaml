@@ -8,3 +8,19 @@ services:
         value: h2
       - key: APP_OPEN_BROWSER
         value: "false"
+
+        envVars:
+      - key: SPRING_PROFILES_ACTIVE
+        value: h2
+      - key: APP_OPEN_BROWSER
+        value: "false"
+      - key: H2_CONSOLE_ENABLED
+        value: "false"
+      - key: DB_URL
+        value: jdbc:h2:mem:municipalsystem;MODE=MySQL;DB_CLOSE_DELAY=-1;DATABASE_TO_LOWER=TRUE;CASE_INSENSITIVE_IDENTIFIERS=TRUE
+      - key: SPRING_JPA_SHOW_SQL
+        value: "false"
+      - key: SERVER_TOMCAT_THREADS_MAX
+        value: "20"
+      - key: SERVER_SERVLET_JSP_INIT_PARAMETERS_DEVELOPMENT
+        value: "false"
