@@ -16,4 +16,11 @@ ENV APP_OPEN_BROWSER=false
 ENV PORT=9124
 EXPOSE 9124
 
-ENTRYPOINT ["java", "-jar", "app.war"]
+ENTRYPOINT ["java", \
+  "-Djava.awt.headless=true", \
+  "-XX:+UseSerialGC", \
+  "-Xms128m", \
+  "-Xmx256m", \
+  "-XX:MaxMetaspaceSize=128m", \
+  "-Xss256k", \
+  "-jar", "app.war"]
