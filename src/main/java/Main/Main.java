@@ -23,7 +23,9 @@ public class Main extends SpringBootServletInitializer {
 
     public static void main(String[] args) {
         SpringApplication app = new SpringApplication(Main.class);
-        app.setHeadless(false); 
+        boolean openBrowser = !"false".equalsIgnoreCase(System.getenv("APP_OPEN_BROWSER"));
+        app.setHeadless(!openBrowser);
         app.run(args);
+      
     }
 }
