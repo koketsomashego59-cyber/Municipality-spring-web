@@ -8,12 +8,6 @@ services:
         value: h2
       - key: APP_OPEN_BROWSER
         value: "false"
-
-        envVars:
-      - key: SPRING_PROFILES_ACTIVE
-        value: h2
-      - key: APP_OPEN_BROWSER
-        value: "false"
       - key: H2_CONSOLE_ENABLED
         value: "false"
       - key: DB_URL
