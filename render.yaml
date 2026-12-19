@@ -3,7 +3,10 @@ services:
     name: municipality-spring-web
     runtime: docker
     plan: free
+    healthCheckPath: /health
     envVars:
+      - key: LAZY_INIT
+        value: "true"
       - key: SPRING_PROFILES_ACTIVE
         value: h2
       - key: APP_OPEN_BROWSER

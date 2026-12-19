@@ -17,7 +17,9 @@ ENV H2_CONSOLE_ENABLED=false
 ENV SPRING_JPA_SHOW_SQL=false
 ENV SERVER_TOMCAT_THREADS_MAX=20
 ENV SERVER_SERVLET_JSP_INIT_PARAMETERS_DEVELOPMENT=false
+ENV LAZY_INIT=true
 ENV PORT=9124
 EXPOSE 9124
 
-ENTRYPOINT ["java", "-Djava.awt.headless=true", "-XX:+UseSerialGC", "-Xms64m", "-Xmx192m", "-XX:MaxMetaspaceSize=144m", "-XX:ReservedCodeCacheSize=48m", "-XX:MaxDirectMemorySize=32m", "-Xss256k", "-jar", "app.war"]
+
+ENTRYPOINT ["java", "-Djava.awt.headless=true", "-XX:+UseSerialGC", "-XX:TieredStopAtLevel=1", "-Xshare:auto", "-Xms128m", "-Xmx300m", "-XX:MaxMetaspaceSize=160m", "-XX:ReservedCodeCacheSize=48m", "-XX:MaxDirectMemorySize=32m", "-Xss256k", "-jar", "app.war"]
